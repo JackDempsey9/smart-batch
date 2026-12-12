@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.env
+*.log
+# Raw eProfiling account pulls: never commit
+tools/live/
+# Built store zips
+store-assets/*.zip
+# Screenshot generator intermediates
+store-assets/_gen/frames/
+store-assets/_gen/full/

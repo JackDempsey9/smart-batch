@@ -1,0 +1,3858 @@
+{
+ "qualification_details": {
+  "code": "UEE30820 - Non Simulated",
+  "description": "Certificate III in Electrotechnology Electrician - Non simulated only"
+ },
+ "status": "ACTIVE",
+ "benchmark_progress": {
+  "work_areas": [
+   {
+    "work_area": "Install / Align Lift Systems",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Fault Find / Repair Process Controls",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Install / Maintain Network Substation Equipment",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Overhaul / Repair Electrical Machines",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Leave/Training",
+    "minutes_worked": 19200,
+    "points": 445.90041025641034,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Service / Repair Lift Systems",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Install / Modify Telecommunications Cabling",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Install / Maintain Rail Signalling Cables and Conductors",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Maintain / Fault Find Circuits and Equipment in Hazardous Areas",
+    "minutes_worked": 7000,
+    "points": 102.72214505494506,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Test / Verify Hazardous Areas Electrical Installations",
+    "minutes_worked": 6200,
+    "points": 138.5257142857143,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Install Refrigeration and Air-conditioning Pipe Work",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Set-up / Configure Programmable Controllers",
+    "minutes_worked": 5600,
+    "points": 125.11999999999999,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Install LV Appliances and Accessories",
+    "minutes_worked": 16820,
+    "points": 392.8561758241758,
+    "percentage_achieved": 0.0,
+    "core_work_area": true,
+    "benchmark_progress": [
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 150,
+      "benchmark": 1,
+      "expected_hours": 1595.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 98.21404395604395,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 400,
+      "benchmark": 2,
+      "expected_hours": 3190.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 52.38082344322344,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 750,
+      "benchmark": 3,
+      "expected_hours": 4785.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 39.28561758241758,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 1000,
+      "benchmark": 4,
+      "expected_hours": 6380.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     }
+    ]
+   },
+   {
+    "work_area": "Terminate LV Cables and Conductors",
+    "minutes_worked": 10500,
+    "points": 258.8345523809524,
+    "percentage_achieved": 0.0,
+    "core_work_area": true,
+    "benchmark_progress": [
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 70,
+      "benchmark": 1,
+      "expected_hours": 1595.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 86.27818412698413,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 300,
+      "benchmark": 2,
+      "expected_hours": 3190.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 57.518789417989424,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 450,
+      "benchmark": 3,
+      "expected_hours": 4875.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 43.139092063492065,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 600,
+      "benchmark": 4,
+      "expected_hours": 6390.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     }
+    ]
+   },
+   {
+    "work_area": "Install Explosion-Protected Wiring Systems and Equipment",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Perform Switching Operations",
+    "minutes_worked": 2800,
+    "points": 62.559999999999995,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Develop and Connect Control Circuits",
+    "minutes_worked": 4600,
+    "points": 102.69464615384615,
+    "percentage_achieved": 0.0,
+    "core_work_area": true,
+    "benchmark_progress": [
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 60,
+      "benchmark": 1,
+      "expected_hours": 1595.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 64.18415384615385,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 160,
+      "benchmark": 2,
+      "expected_hours": 3190.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 34.23154871794872,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 300,
+      "benchmark": 3,
+      "expected_hours": 4785.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 25.673661538461538,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 400,
+      "benchmark": 4,
+      "expected_hours": 6380.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     }
+    ]
+   },
+   {
+    "work_area": "Maintain / Repair LV Circuits and Equipment",
+    "minutes_worked": 15600,
+    "points": 398.3788717948718,
+    "percentage_achieved": 0.0,
+    "core_work_area": true,
+    "benchmark_progress": [
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 150,
+      "benchmark": 1,
+      "expected_hours": 1595.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 99.59471794871796,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 400,
+      "benchmark": 2,
+      "expected_hours": 3190.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 53.11718290598291,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 750,
+      "benchmark": 3,
+      "expected_hours": 4785.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 39.83788717948718,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 1000,
+      "benchmark": 4,
+      "expected_hours": 6380.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     }
+    ]
+   },
+   {
+    "work_area": "Install / Fabricate LV Wiring Systems and Supports",
+    "minutes_worked": 30660,
+    "points": 725.0435885714286,
+    "percentage_achieved": 0.0,
+    "core_work_area": true,
+    "benchmark_progress": [
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 180,
+      "benchmark": 1,
+      "expected_hours": 1595.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 480,
+      "benchmark": 2,
+      "expected_hours": 3190.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 80.56039873015872,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 900,
+      "benchmark": 3,
+      "expected_hours": 4785.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 60.42029904761905,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 1200,
+      "benchmark": 4,
+      "expected_hours": 6380.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     }
+    ]
+   },
+   {
+    "work_area": "Install and Commission Split System Air-conditioning",
+    "minutes_worked": 8400,
+    "points": 187.67999999999998,
+    "percentage_achieved": 0.0,
+    "core_work_area": false,
+    "benchmark_progress": []
+   },
+   {
+    "work_area": "Test and Connect LV Machines",
+    "minutes_worked": 30800,
+    "points": 688.1599999999999,
+    "percentage_achieved": 0.0,
+    "core_work_area": true,
+    "benchmark_progress": [
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 60,
+      "benchmark": 1,
+      "expected_hours": 1595.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 160,
+      "benchmark": 2,
+      "expected_hours": 3190.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 300,
+      "benchmark": 3,
+      "expected_hours": 4785.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 400,
+      "benchmark": 4,
+      "expected_hours": 6380.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     }
+    ]
+   },
+   {
+    "work_area": "Test / Verify LV Circuits and Equipment",
+    "minutes_worked": 15000,
+    "points": 374.5590945054945,
+    "percentage_achieved": 0.0,
+    "core_work_area": true,
+    "benchmark_progress": [
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 150,
+      "benchmark": 1,
+      "expected_hours": 1595.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 93.63977362637362,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 400,
+      "benchmark": 2,
+      "expected_hours": 3190.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 49.9412126007326,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 750,
+      "benchmark": 3,
+      "expected_hours": 4785.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 37.45590945054945,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 1000,
+      "benchmark": 4,
+      "expected_hours": 6380.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     }
+    ]
+   },
+   {
+    "work_area": "Select / Arrange LV Wiring and Equipment",
+    "minutes_worked": 12000,
+    "points": 295.48944175824175,
+    "percentage_achieved": 0.0,
+    "core_work_area": true,
+    "benchmark_progress": [
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 60,
+      "benchmark": 1,
+      "expected_hours": 1595.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 100.0,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 160,
+      "benchmark": 2,
+      "expected_hours": 3190.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 98.49648058608058,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 300,
+      "benchmark": 3,
+      "expected_hours": 4785.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "apprentice_benchmark_progress_percent": 73.87236043956044,
+      "expected_progress_percent": 2.7457582876533544,
+      "total_card_hours": 3506.3333333333335,
+      "points_required": 400,
+      "benchmark": 4,
+      "expected_hours": 6380.0,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 0.0
+     }
+    ]
+   }
+  ],
+  "benchmark_points_requirements": [
+   {
+    "benchmarks": [
+     {
+      "total_card_hours": 0.0,
+      "points_required": 880,
+      "benchmark": 1,
+      "total_core_work_area_points": 3236.016370989011,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "total_card_hours": 0.0,
+      "points_required": 2460,
+      "benchmark": 2,
+      "total_core_work_area_points": 3236.016370989011,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "total_card_hours": 0.0,
+      "points_required": 4500,
+      "benchmark": 3,
+      "total_core_work_area_points": 3236.016370989011,
+      "total_elective_work_area_points": 0.0
+     },
+     {
+      "total_card_hours": 0.0,
+      "points_required": 6000,
+      "benchmark": 4,
+      "total_core_work_area_points": 3236.016370989011,
+      "total_elective_work_area_points": 0.0
+     }
+    ],
+    "experience_points": 6000.0,
+    "grouping": "coreWorkAreas"
+   },
+   {
+    "benchmarks": [
+     {
+      "total_card_hours": 0.0,
+      "points_required": 60,
+      "benchmark": 1,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 1625.5482695970693
+     },
+     {
+      "total_card_hours": 0.0,
+      "points_required": 160,
+      "benchmark": 2,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 1625.5482695970693
+     },
+     {
+      "total_card_hours": 0.0,
+      "points_required": 300,
+      "benchmark": 3,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 1625.5482695970693
+     },
+     {
+      "total_card_hours": 0.0,
+      "points_required": 400,
+      "benchmark": 4,
+      "total_core_work_area_points": 0.0,
+      "total_elective_work_area_points": 1625.5482695970693
+     }
+    ],
+    "experience_points": 400.0,
+    "grouping": "electiveWorkAreas"
+   }
+  ],
+  "expected_progress_percent": 2.7457582876533553,
+  "current_benchmark": 2,
+  "qualification_points_required": 7900.0
+ },
+ "experience": {
+  "units": [
+   {
+    "reason": "2 criterias are required. 1 criterias satisfy requirements.",
+    "percentage_progress": 50.0,
+    "percentage_update_date": "2025-03-28",
+    "unit_code": "UEEEL0003 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "work_areas_met": 1,
+    "work_areas_met_details": [
+     {
+      "work_area": "Select / Arrange LV Wiring and Equipment",
+      "minutes_worked": 0,
+      "points": 295.48944175824175,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 3,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Install LV Appliances and Accessories",
+      "minutes_worked": 0,
+      "points": 392.8561758241758,
+      "points_required": 400.0,
+      "percentage_achieved": 98.21404395604395,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Maintain / Repair LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 398.3788717948718,
+      "points_required": 400.0,
+      "percentage_achieved": 99.59471794871796,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Mount / Connect Switchgear and Controlgear",
+      "minutes_worked": 0,
+      "points": 0.0,
+      "points_required": 400.0,
+      "percentage_achieved": 0.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "criterias_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 200 experience points in the following work area:",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Select / Arrange LV Wiring and Equipment",
+        "minutes_worked": 0,
+        "points": 295.48944175824175,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ],
+    "criterias_not_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 400 experience points in AT LEAST ONE (1) of the following work areas:",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Install LV Appliances and Accessories",
+        "minutes_worked": 0,
+        "points": 392.8561758241758,
+        "points_required": 400.0,
+        "percentage_achieved": 98.21404395604395,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Maintain / Repair LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 398.3788717948718,
+        "points_required": 400.0,
+        "percentage_achieved": 99.59471794871796,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Mount / Connect Switchgear and Controlgear",
+        "minutes_worked": 0,
+        "points": 0.0,
+        "points_required": 400.0,
+        "percentage_achieved": 0.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "reason": "3 work areas required. 1 work areas met, 2 work areas not met",
+    "percentage_progress": 63.460766544566546,
+    "percentage_update_date": "2025-08-17",
+    "unit_code": "UEEEL0005 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "minimum_work_areas": 3,
+    "work_areas_met": 1,
+    "work_areas_met_details": [
+     {
+      "work_area": "Test and Connect LV Machines",
+      "minutes_worked": 0,
+      "points": 688.1599999999999,
+      "points_required": 400.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 2,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Terminate LV Cables and Conductors",
+      "minutes_worked": 0,
+      "points": 258.8345523809524,
+      "points_required": 400.0,
+      "percentage_achieved": 64.7086380952381,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Develop and Connect Control Circuits",
+      "minutes_worked": 0,
+      "points": 102.69464615384615,
+      "points_required": 400.0,
+      "percentage_achieved": 25.673661538461538,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "minimum_experience_text": "Minimum of 400 experience points in the following work areas:"
+   },
+   {
+    "reason": "3 criterias are required. 2 criterias satisfy requirements.",
+    "percentage_progress": 66.66666666666667,
+    "percentage_update_date": "2025-03-28",
+    "unit_code": "UEEEL0008 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "work_areas_met": 3,
+    "work_areas_met_details": [
+     {
+      "work_area": "Select / Arrange LV Wiring and Equipment",
+      "minutes_worked": 0,
+      "points": 295.48944175824175,
+      "points_required": 50.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Terminate LV Cables and Conductors",
+      "minutes_worked": 0,
+      "points": 258.8345523809524,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test / Verify LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 374.5590945054945,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 2,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Install LV Appliances and Accessories",
+      "minutes_worked": 0,
+      "points": 392.8561758241758,
+      "points_required": 400.0,
+      "percentage_achieved": 98.21404395604395,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Maintain / Repair LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 398.3788717948718,
+      "points_required": 400.0,
+      "percentage_achieved": 99.59471794871796,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "criterias_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 50 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Select / Arrange LV Wiring and Equipment",
+        "minutes_worked": 0,
+        "points": 295.48944175824175,
+        "points_required": 50.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     },
+     {
+      "minimum_experience_text": "Minimum of 200 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 2,
+      "work_areas": [
+       {
+        "work_area": "Terminate LV Cables and Conductors",
+        "minutes_worked": 0,
+        "points": 258.8345523809524,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Test / Verify LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 374.5590945054945,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ],
+    "criterias_not_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 400 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 2,
+      "work_areas": [
+       {
+        "work_area": "Install LV Appliances and Accessories",
+        "minutes_worked": 0,
+        "points": 392.8561758241758,
+        "points_required": 400.0,
+        "percentage_achieved": 98.21404395604395,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Maintain / Repair LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 398.3788717948718,
+        "points_required": 400.0,
+        "percentage_achieved": 99.59471794871796,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "reason": "3 criterias are required. 2 criterias satisfy requirements.",
+    "percentage_progress": 66.66666666666667,
+    "percentage_update_date": "2025-03-28",
+    "unit_code": "UEEEL0009 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "work_areas_met": 3,
+    "work_areas_met_details": [
+     {
+      "work_area": "Select / Arrange LV Wiring and Equipment",
+      "minutes_worked": 0,
+      "points": 295.48944175824175,
+      "points_required": 50.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Terminate LV Cables and Conductors",
+      "minutes_worked": 0,
+      "points": 258.8345523809524,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test / Verify LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 374.5590945054945,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 2,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Install LV Appliances and Accessories",
+      "minutes_worked": 0,
+      "points": 392.8561758241758,
+      "points_required": 400.0,
+      "percentage_achieved": 98.21404395604395,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Maintain / Repair LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 398.3788717948718,
+      "points_required": 400.0,
+      "percentage_achieved": 99.59471794871796,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "criterias_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 50 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Select / Arrange LV Wiring and Equipment",
+        "minutes_worked": 0,
+        "points": 295.48944175824175,
+        "points_required": 50.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     },
+     {
+      "minimum_experience_text": "Minimum of 200 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 2,
+      "work_areas": [
+       {
+        "work_area": "Terminate LV Cables and Conductors",
+        "minutes_worked": 0,
+        "points": 258.8345523809524,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Test / Verify LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 374.5590945054945,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ],
+    "criterias_not_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 400 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 2,
+      "work_areas": [
+       {
+        "work_area": "Install LV Appliances and Accessories",
+        "minutes_worked": 0,
+        "points": 392.8561758241758,
+        "points_required": 400.0,
+        "percentage_achieved": 98.21404395604395,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Maintain / Repair LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 398.3788717948718,
+        "points_required": 400.0,
+        "percentage_achieved": 99.59471794871796,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "reason": "3 criterias are required. 2 criterias satisfy requirements.",
+    "percentage_progress": 66.66666666666667,
+    "percentage_update_date": "2025-03-28",
+    "unit_code": "UEEEL0010 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "work_areas_met": 3,
+    "work_areas_met_details": [
+     {
+      "work_area": "Select / Arrange LV Wiring and Equipment",
+      "minutes_worked": 0,
+      "points": 295.48944175824175,
+      "points_required": 50.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Terminate LV Cables and Conductors",
+      "minutes_worked": 0,
+      "points": 258.8345523809524,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test / Verify LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 374.5590945054945,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 2,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Install LV Appliances and Accessories",
+      "minutes_worked": 0,
+      "points": 392.8561758241758,
+      "points_required": 400.0,
+      "percentage_achieved": 98.21404395604395,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Maintain / Repair LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 398.3788717948718,
+      "points_required": 400.0,
+      "percentage_achieved": 99.59471794871796,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "criterias_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 50 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Select / Arrange LV Wiring and Equipment",
+        "minutes_worked": 0,
+        "points": 295.48944175824175,
+        "points_required": 50.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     },
+     {
+      "minimum_experience_text": "Minimum of 200 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 2,
+      "work_areas": [
+       {
+        "work_area": "Terminate LV Cables and Conductors",
+        "minutes_worked": 0,
+        "points": 258.8345523809524,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Test / Verify LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 374.5590945054945,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ],
+    "criterias_not_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 400 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 2,
+      "work_areas": [
+       {
+        "work_area": "Install LV Appliances and Accessories",
+        "minutes_worked": 0,
+        "points": 392.8561758241758,
+        "points_required": 400.0,
+        "percentage_achieved": 98.21404395604395,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Maintain / Repair LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 398.3788717948718,
+        "points_required": 400.0,
+        "percentage_achieved": 99.59471794871796,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "reason": "2 criterias are required. 0 criterias satisfy requirements.",
+    "percentage_progress": 0.0,
+    "percentage_update_date": "2024-08-06",
+    "unit_code": "UEEEL0012 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "work_areas_met": 1,
+    "work_areas_met_details": [
+     {
+      "work_area": "Test and Connect LV Machines",
+      "minutes_worked": 0,
+      "points": 688.1599999999999,
+      "points_required": 400.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 6,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Terminate LV Cables and Conductors",
+      "minutes_worked": 0,
+      "points": 258.8345523809524,
+      "points_required": 400.0,
+      "percentage_achieved": 64.7086380952381,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Maintain / Repair LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 398.3788717948718,
+      "points_required": 400.0,
+      "percentage_achieved": 99.59471794871796,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Develop and Connect Control Circuits",
+      "minutes_worked": 0,
+      "points": 102.69464615384615,
+      "points_required": 400.0,
+      "percentage_achieved": 25.673661538461538,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Install / Fabricate LV Wiring Systems and Supports",
+      "minutes_worked": 0,
+      "points": 725.0435885714286,
+      "points_required": 750.0,
+      "percentage_achieved": 96.67247847619048,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Install LV Appliances and Accessories",
+      "minutes_worked": 0,
+      "points": 392.8561758241758,
+      "points_required": 750.0,
+      "percentage_achieved": 52.38082344322344,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test / Verify LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 374.5590945054945,
+      "points_required": 750.0,
+      "percentage_achieved": 49.9412126007326,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "criterias_not_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 400 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 4,
+      "work_areas": [
+       {
+        "work_area": "Terminate LV Cables and Conductors",
+        "minutes_worked": 0,
+        "points": 258.8345523809524,
+        "points_required": 400.0,
+        "percentage_achieved": 64.7086380952381,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Maintain / Repair LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 398.3788717948718,
+        "points_required": 400.0,
+        "percentage_achieved": 99.59471794871796,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Test and Connect LV Machines",
+        "minutes_worked": 0,
+        "points": 688.1599999999999,
+        "points_required": 400.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Develop and Connect Control Circuits",
+        "minutes_worked": 0,
+        "points": 102.69464615384615,
+        "points_required": 400.0,
+        "percentage_achieved": 25.673661538461538,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     },
+     {
+      "minimum_experience_text": "Minimum of 750 experience points in ALL of the following work areas:",
+      "minimum_work_areas": 3,
+      "work_areas": [
+       {
+        "work_area": "Install / Fabricate LV Wiring Systems and Supports",
+        "minutes_worked": 0,
+        "points": 725.0435885714286,
+        "points_required": 750.0,
+        "percentage_achieved": 96.67247847619048,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Install LV Appliances and Accessories",
+        "minutes_worked": 0,
+        "points": 392.8561758241758,
+        "points_required": 750.0,
+        "percentage_achieved": 52.38082344322344,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Test / Verify LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 374.5590945054945,
+        "points_required": 750.0,
+        "percentage_achieved": 49.9412126007326,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "reason": "2 work areas required. 0 work areas met, 2 work areas not met",
+    "percentage_progress": 64.41149719169718,
+    "percentage_update_date": "2025-03-13",
+    "unit_code": "UEEEL0014 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "minimum_work_areas": 2,
+    "work_areas_met": 0,
+    "work_areas_met_details": [],
+    "work_areas_not_met": 2,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Maintain / Repair LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 398.3788717948718,
+      "points_required": 600.0,
+      "percentage_achieved": 66.39647863247863,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test / Verify LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 374.5590945054945,
+      "points_required": 600.0,
+      "percentage_achieved": 62.42651575091575,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "minimum_experience_text": "Minimum of 600 experience points in ALL of the following work areas:"
+   },
+   {
+    "reason": "2 criterias are required. 1 criterias satisfy requirements.",
+    "percentage_progress": 50.0,
+    "percentage_update_date": "2025-03-28",
+    "unit_code": "UEEEL0018 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "work_areas_met": 1,
+    "work_areas_met_details": [
+     {
+      "work_area": "Select / Arrange LV Wiring and Equipment",
+      "minutes_worked": 0,
+      "points": 295.48944175824175,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 2,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Install LV Appliances and Accessories",
+      "minutes_worked": 0,
+      "points": 392.8561758241758,
+      "points_required": 400.0,
+      "percentage_achieved": 98.21404395604395,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Maintain / Repair LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 398.3788717948718,
+      "points_required": 400.0,
+      "percentage_achieved": 99.59471794871796,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "criterias_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 200 experience points in the following work area:",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Select / Arrange LV Wiring and Equipment",
+        "minutes_worked": 0,
+        "points": 295.48944175824175,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ],
+    "criterias_not_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 400 experience points in AT LEAST ONE (1) of the following work areas:",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Install LV Appliances and Accessories",
+        "minutes_worked": 0,
+        "points": 392.8561758241758,
+        "points_required": 400.0,
+        "percentage_achieved": 98.21404395604395,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Maintain / Repair LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 398.3788717948718,
+        "points_required": 400.0,
+        "percentage_achieved": 99.59471794871796,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "reason": "3 criterias are required. 3 criterias satisfy requirements.",
+    "percentage_progress": 100.0,
+    "percentage_update_date": "2025-03-13",
+    "unit_code": "UEEEL0023 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": true,
+    "work_areas_met": 5,
+    "work_areas_met_details": [
+     {
+      "work_area": "Terminate LV Cables and Conductors",
+      "minutes_worked": 0,
+      "points": 258.8345523809524,
+      "points_required": 150.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Install / Fabricate LV Wiring Systems and Supports",
+      "minutes_worked": 0,
+      "points": 725.0435885714286,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test / Verify LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 374.5590945054945,
+      "points_required": 50.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Overhaul / Repair Electrical Machines",
+      "minutes_worked": 0,
+      "points": 62.559999999999995,
+      "points_required": 50.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test and Connect LV Machines",
+      "minutes_worked": 0,
+      "points": 688.1599999999999,
+      "points_required": 50.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 4,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Maintain / Repair LV Wiring Systems and Supports",
+      "minutes_worked": 0,
+      "points": 0.0,
+      "points_required": 200.0,
+      "percentage_achieved": 0.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Wind / Place Coils",
+      "minutes_worked": 0,
+      "points": 0.0,
+      "points_required": 200.0,
+      "percentage_achieved": 0.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Mount / Connect Switchgear and Controlgear",
+      "minutes_worked": 0,
+      "points": 0.0,
+      "points_required": 200.0,
+      "percentage_achieved": 0.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Overhaul / Repair Switchgear and Controlgear",
+      "minutes_worked": 0,
+      "points": 0.0,
+      "points_required": 50.0,
+      "percentage_achieved": 0.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "criterias_met_details": [
+     {
+      "minimum_experience_text": "Minimum of 150 experience points in AT LEAST ONE (1) of the following work areas",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Terminate LV Cables and Conductors",
+        "minutes_worked": 0,
+        "points": 258.8345523809524,
+        "points_required": 150.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     },
+     {
+      "minimum_experience_text": "Minimum of 200 experience points in AT LEAST ONE (1) of the following work areas",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Install / Fabricate LV Wiring Systems and Supports",
+        "minutes_worked": 0,
+        "points": 725.0435885714286,
+        "points_required": 200.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Maintain / Repair LV Wiring Systems and Supports",
+        "minutes_worked": 0,
+        "points": 0.0,
+        "points_required": 200.0,
+        "percentage_achieved": 0.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Wind / Place Coils",
+        "minutes_worked": 0,
+        "points": 0.0,
+        "points_required": 200.0,
+        "percentage_achieved": 0.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Mount / Connect Switchgear and Controlgear",
+        "minutes_worked": 0,
+        "points": 0.0,
+        "points_required": 200.0,
+        "percentage_achieved": 0.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     },
+     {
+      "minimum_experience_text": "Minimum of 50 experience points in AT LEAST ONE (1) of the following work areas",
+      "minimum_work_areas": 1,
+      "work_areas": [
+       {
+        "work_area": "Test / Verify LV Circuits and Equipment",
+        "minutes_worked": 0,
+        "points": 374.5590945054945,
+        "points_required": 50.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Overhaul / Repair Electrical Machines",
+        "minutes_worked": 0,
+        "points": 62.559999999999995,
+        "points_required": 50.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Test and Connect LV Machines",
+        "minutes_worked": 0,
+        "points": 688.1599999999999,
+        "points_required": 50.0,
+        "percentage_achieved": 100.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       },
+       {
+        "work_area": "Overhaul / Repair Switchgear and Controlgear",
+        "minutes_worked": 0,
+        "points": 0.0,
+        "points_required": 50.0,
+        "percentage_achieved": 0.0,
+        "core_work_area": false,
+        "benchmark_progress": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "reason": "2 work areas required. 2 work areas met, 0 work areas not met",
+    "percentage_progress": 100.0,
+    "percentage_update_date": "2025-08-17",
+    "unit_code": "UEEEL0024 - Non simulated only",
+    "is_core_unit": true,
+    "requirements_met": true,
+    "minimum_work_areas": 2,
+    "work_areas_met": 2,
+    "work_areas_met_details": [
+     {
+      "work_area": "Terminate LV Cables and Conductors",
+      "minutes_worked": 0,
+      "points": 258.8345523809524,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test and Connect LV Machines",
+      "minutes_worked": 0,
+      "points": 688.1599999999999,
+      "points_required": 200.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 0,
+    "work_areas_not_met_details": [],
+    "minimum_experience_text": "Minimum of 200 experience points in ALL of the following work areas:"
+   },
+   {
+    "reason": "8 work areas required. 1 work areas met, 7 work areas not met",
+    "percentage_progress": 53.97111088888889,
+    "percentage_update_date": "2025-12-15",
+    "unit_code": "UEEEL0039 - Non simulated version",
+    "is_core_unit": true,
+    "requirements_met": false,
+    "minimum_work_areas": 8,
+    "work_areas_met": 1,
+    "work_areas_met_details": [
+     {
+      "work_area": "Test and Connect LV Machines",
+      "minutes_worked": 0,
+      "points": 688.1599999999999,
+      "points_required": 400.0,
+      "percentage_achieved": 100.0,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "work_areas_not_met": 7,
+    "work_areas_not_met_details": [
+     {
+      "work_area": "Terminate LV Cables and Conductors",
+      "minutes_worked": 0,
+      "points": 258.8345523809524,
+      "points_required": 600.0,
+      "percentage_achieved": 43.139092063492065,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Install / Fabricate LV Wiring Systems and Supports",
+      "minutes_worked": 0,
+      "points": 725.0435885714286,
+      "points_required": 1000.0,
+      "percentage_achieved": 72.50435885714286,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Install LV Appliances and Accessories",
+      "minutes_worked": 0,
+      "points": 392.8561758241758,
+      "points_required": 1000.0,
+      "percentage_achieved": 39.28561758241758,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Maintain / Repair LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 398.3788717948718,
+      "points_required": 1000.0,
+      "percentage_achieved": 39.83788717948718,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Select / Arrange LV Wiring and Equipment",
+      "minutes_worked": 0,
+      "points": 295.48944175824175,
+      "points_required": 400.0,
+      "percentage_achieved": 73.87236043956044,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Develop and Connect Control Circuits",
+      "minutes_worked": 0,
+      "points": 102.69464615384615,
+      "points_required": 400.0,
+      "percentage_achieved": 25.673661538461538,
+      "core_work_area": false,
+      "benchmark_progress": []
+     },
+     {
+      "work_area": "Test / Verify LV Circuits and Equipment",
+      "minutes_worked": 0,
+      "points": 374.5590945054945,
+      "points_required": 1000.0,
+      "percentage_achieved": 37.45590945054945,
+      "core_work_area": false,
+      "benchmark_progress": []
+     }
+    ],
+    "minimum_experience_text": "Minimum of the following experience points in the following work areas:"
+   }
+  ]
+ },
+ "demonstration": [
+  {
+   "unit_code": "UEEEL0003 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 69.56521739130434,
+   "elements_not_satisfied": [
+    {
+     "element": "PE2 - arranging the control and protection for electrical installations with and without safety services",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "Domestic / residential AND  Arrange control and protection",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Domestic / residential"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Arrange control and protection"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000073"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE3 - Arranging, testing and terminating a multiple earthed neutral (MEN) earthing system",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Arrange MEN earthing system"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Arrange MEN earthing system"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE11 - Determining individual load requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Maximum demand of final subcircuits"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Maximum demand of final subcircuits"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE12 - rranging and terminating circuits, control and protective devices to comply with requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Divide installation into circuits"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Divide installation into circuits"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000147"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE12 - Arranging and terminating circuits, control and protective devices to comply with requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Select fuse"
+      },
+      {
+       "equipment_range": "Select circuit breaker"
+      },
+      {
+       "equipment_range": "Select RCD / RCBO"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Select fuse"
+       },
+       {
+        "equipment_range": "Select circuit breaker"
+       },
+       {
+        "equipment_range": "Select RCD / RCBO"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000071"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE13 - Selecting circuit protective devices and residual current devices (RCDs) that comply with all requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Select fault current limiter"
+      },
+      {
+       "equipment_range": "Select fuse"
+      },
+      {
+       "equipment_range": "Select circuit breaker"
+      },
+      {
+       "equipment_range": "Select circuit breaker to operate when installation is in island mode"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Select fault current limiter"
+       },
+       {
+        "equipment_range": "Select fuse"
+       },
+       {
+        "equipment_range": "Select circuit breaker"
+       },
+       {
+        "equipment_range": "Select circuit breaker to operate when installation is in island mode"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000071"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE13 - Selecting circuit protective devices and residual current devices (RCDs) that comply with all requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Select RCD / RCBO"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Select RCD / RCBO"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE19 - Dividing installation into circuits",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Divide installation into circuits"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Divide installation into circuits"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000147"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE22 - Selecting overcurrent protection devices, circuit breakers and RCDs/RCBOs",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Select circuit breaker"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Select circuit breaker"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000071"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE22 - Selecting overcurrent protection devices, circuit breakers and RCDs/RCBOs",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Select RCD / RCBO"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Select RCD / RCBO"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit_code": "UEEEL0005 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 85.71428571428571,
+   "elements_not_satisfied": [
+    {
+     "element": "PE6 - developing forward reverse circuit requiring interlocking from a description of the circuit operation, including jog and interlock functions",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Braking / reversing circuit"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Braking / reversing circuit"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000122"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Develop and Connect Control Circuits"
+      }
+     ]
+    },
+    {
+     "element": "PE6 - developing forward reverse circuit requiring interlocking from a description of the circuit operation, including jog and interlock functions",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Motor jogging circuit"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Motor jogging circuit"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000122"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Develop and Connect Control Circuits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit_code": "UEEEL0008 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 75.0,
+   "elements_not_satisfied": [
+    {
+     "element": "PE2 - checking circuits are isolated in accordance with workplace procedures and regulatory requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Safe isolation / lock out tag out) AND (Cooking appliance OR Space heating OR Trace heating OR Water heater / heat pump OR Three phase heating appliance OR Heating)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Safe isolation / lock out tag out"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Cooking appliance"
+         },
+         {
+          "equipment_range": "Space heating"
+         },
+         {
+          "equipment_range": "Trace heating"
+         },
+         {
+          "equipment_range": "Water heater / heat pump"
+         },
+         {
+          "equipment_range": "Three phase heating appliance"
+         },
+         {
+          "equipment_range": "Heating"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit_code": "UEEEL0009 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 91.66666666666667,
+   "elements_not_satisfied": [
+    {
+     "element": "PE6 - determining the cause of low illuminance level in existing lighting circuits and equipment",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Open circuit OR Short circuit OR Insulation failure OR Incorrect connections OR Component failure OR Mechanical failure OR Other Fault) AND (Lighting \u2013 domestic OR Lighting \u2013 commercial OR Lighting \u2013 industrial OR Smoke and fire detector OR Lighting)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Open circuit"
+         },
+         {
+          "equipment_range": "Short circuit"
+         },
+         {
+          "equipment_range": "Insulation failure"
+         },
+         {
+          "equipment_range": "Incorrect connections"
+         },
+         {
+          "equipment_range": "Component failure"
+         },
+         {
+          "equipment_range": "Mechanical failure"
+         },
+         {
+          "equipment_range": "Other Fault"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Lighting \u2013 domestic"
+         },
+         {
+          "equipment_range": "Lighting \u2013 commercial"
+         },
+         {
+          "equipment_range": "Lighting \u2013 industrial"
+         },
+         {
+          "equipment_range": "Lighting\u2013domestic"
+         },
+         {
+          "equipment_range": "Lighting\u2013commercial"
+         },
+         {
+          "equipment_range": "Lighting\u2013industrial"
+         },
+         {
+          "equipment_range": "Smoke and fire detector"
+         },
+         {
+          "equipment_range": "Lighting"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE9 - identifying faulty components in luminaires and auxiliary/control equipment from test results",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Open circuit OR Short circuit OR Insulation failure OR Incorrect connections OR Component failure OR Mechanical failure OR Unsafe condition OR Other Fault) AND (Lighting \u2013 domestic OR Lighting \u2013 commercial OR Lighting \u2013 industrial OR Smoke and fire detector OR Lighting)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Open circuit"
+         },
+         {
+          "equipment_range": "Short circuit"
+         },
+         {
+          "equipment_range": "Insulation failure"
+         },
+         {
+          "equipment_range": "Incorrect connections"
+         },
+         {
+          "equipment_range": "Component failure"
+         },
+         {
+          "equipment_range": "Mechanical failure"
+         },
+         {
+          "equipment_range": "Unsafe condition"
+         },
+         {
+          "equipment_range": "Other Fault"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Lighting \u2013 domestic"
+         },
+         {
+          "equipment_range": "Lighting \u2013 commercial"
+         },
+         {
+          "equipment_range": "Lighting \u2013 industrial"
+         },
+         {
+          "equipment_range": "Lighting\u2013domestic"
+         },
+         {
+          "equipment_range": "Lighting\u2013commercial"
+         },
+         {
+          "equipment_range": "Lighting\u2013industrial"
+         },
+         {
+          "equipment_range": "Smoke and fire detector"
+         },
+         {
+          "equipment_range": "Lighting"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit_code": "UEEEL0010 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 59.09090909090909,
+   "elements_not_satisfied": [
+    {
+     "element": "PE2 - checking circuits are isolated in accordance with workplace procedures and regulatory requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Safe isolation / lock out tag out) AND (Single phase socket outlet OR Three phase socket outlet OR 10 A socket outlet OR 15 A socket outlet OR \u2265 20 A socket outlet OR Pendant socket outlet OR Socket outlet)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Safe isolation / lock out tag out"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Single phase socket outlet"
+         },
+         {
+          "equipment_range": "Three phase socket outlet"
+         },
+         {
+          "equipment_range": "10 A socket outlet"
+         },
+         {
+          "equipment_range": "15 A socket outlet"
+         },
+         {
+          "equipment_range": "\u2265 20 A socket outlet"
+         },
+         {
+          "equipment_range": "Pendant socket outlet"
+         },
+         {
+          "equipment_range": "Socket outlet"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE4 - altering existing socket outlets circuits to comply with specified operating parameters",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Single phase socket outlet"
+      },
+      {
+       "equipment_range": "Three phase socket outlet"
+      },
+      {
+       "equipment_range": "10 A socket outlet"
+      },
+      {
+       "equipment_range": "15 A socket outlet"
+      },
+      {
+       "equipment_range": "\u2265 20 A socket outlet"
+      },
+      {
+       "equipment_range": "Pendant socket outlet"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Single phase socket outlet"
+       },
+       {
+        "equipment_range": "Three phase socket outlet"
+       },
+       {
+        "equipment_range": "10 A socket outlet"
+       },
+       {
+        "equipment_range": "15 A socket outlet"
+       },
+       {
+        "equipment_range": "\u2265 20 A socket outlet"
+       },
+       {
+        "equipment_range": "Pendant socket outlet"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE6 - determining conditions causing existing socket outlets circuits to be unsafe",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Unsafe condition) AND (Single phase socket outlet OR Three phase socket outlet OR 10 A socket outlet OR 15 A socket outlet OR \u2265 20 A socket outlet OR Pendant socket outlet OR Socket outlet)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Unsafe condition"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Single phase socket outlet"
+         },
+         {
+          "equipment_range": "Three phase socket outlet"
+         },
+         {
+          "equipment_range": "10 A socket outlet"
+         },
+         {
+          "equipment_range": "15 A socket outlet"
+         },
+         {
+          "equipment_range": "\u2265 20 A socket outlet"
+         },
+         {
+          "equipment_range": "Pendant socket outlet"
+         },
+         {
+          "equipment_range": "Socket outlet"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE9 - verifying correct operation of the installed circuits, including dead testing to comply with industry standards",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Resistance / continuity) AND (Single phase socket outlet OR Three phase socket outlet OR 10 A socket outlet OR 15 A socket outlet OR \u2265 20 A socket outlet OR Pendant socket outlet OR Socket outlet)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Resistance / continuity"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Single phase socket outlet"
+         },
+         {
+          "equipment_range": "Three phase socket outlet"
+         },
+         {
+          "equipment_range": "10 A socket outlet"
+         },
+         {
+          "equipment_range": "15 A socket outlet"
+         },
+         {
+          "equipment_range": "\u2265 20 A socket outlet"
+         },
+         {
+          "equipment_range": "Pendant socket outlet"
+         },
+         {
+          "equipment_range": "Socket outlet"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE9 - verifying correct operation of the installed circuits, including dead testing to comply with industry standards",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Insulation resistance) AND (Single phase socket outlet OR Three phase socket outlet OR 10 A socket outlet OR 15 A socket outlet OR \u2265 20 A socket outlet OR Pendant socket outlet OR Socket outlet)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Insulation resistance"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Single phase socket outlet"
+         },
+         {
+          "equipment_range": "Three phase socket outlet"
+         },
+         {
+          "equipment_range": "10 A socket outlet"
+         },
+         {
+          "equipment_range": "15 A socket outlet"
+         },
+         {
+          "equipment_range": "\u2265 20 A socket outlet"
+         },
+         {
+          "equipment_range": "Pendant socket outlet"
+         },
+         {
+          "equipment_range": "Socket outlet"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE9 - verifying correct operation of the installed circuits, including dead testing to comply with industry standards",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Polarity OR Phase rotation) AND (Single phase socket outlet OR Three phase socket outlet OR 10 A socket outlet OR 15 A socket outlet OR \u2265 20 A socket outlet OR Pendant socket outlet OR Socket outlet)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Polarity"
+         },
+         {
+          "equipment_range": "Phase rotation"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Single phase socket outlet"
+         },
+         {
+          "equipment_range": "Three phase socket outlet"
+         },
+         {
+          "equipment_range": "10 A socket outlet"
+         },
+         {
+          "equipment_range": "15 A socket outlet"
+         },
+         {
+          "equipment_range": "\u2265 20 A socket outlet"
+         },
+         {
+          "equipment_range": "Pendant socket outlet"
+         },
+         {
+          "equipment_range": "Socket outlet"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE10 - verifying the polarity of switched socket outlets",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Polarity) AND (Single phase socket outlet OR Three phase socket outlet OR 10 A socket outlet OR 15 A socket outlet OR \u2265 20 A socket outlet OR Pendant socket outlet OR Socket outlet)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Polarity"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Single phase socket outlet"
+         },
+         {
+          "equipment_range": "Three phase socket outlet"
+         },
+         {
+          "equipment_range": "10 A socket outlet"
+         },
+         {
+          "equipment_range": "15 A socket outlet"
+         },
+         {
+          "equipment_range": "\u2265 20 A socket outlet"
+         },
+         {
+          "equipment_range": "Pendant socket outlet"
+         },
+         {
+          "equipment_range": "Socket outlet"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE10 - verifying the polarity of switched socket outlets",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Open circuit OR Short circuit OR Insulation failure OR Incorrect connections OR Component failure OR Mechanical failure OR Unsafe condition OR Other Fault) AND (Single phase socket outlet OR Three phase socket outlet OR 10 A socket outlet OR 15 A socket outlet OR \u2265 20 A socket outlet OR Pendant socket outlet OR Socket outlet)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Open circuit"
+         },
+         {
+          "equipment_range": "Short circuit"
+         },
+         {
+          "equipment_range": "Insulation failure"
+         },
+         {
+          "equipment_range": "Incorrect connections"
+         },
+         {
+          "equipment_range": "Component failure"
+         },
+         {
+          "equipment_range": "Mechanical failure"
+         },
+         {
+          "equipment_range": "Unsafe condition"
+         },
+         {
+          "equipment_range": "Other Fault"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Single phase socket outlet"
+         },
+         {
+          "equipment_range": "Three phase socket outlet"
+         },
+         {
+          "equipment_range": "10 A socket outlet"
+         },
+         {
+          "equipment_range": "15 A socket outlet"
+         },
+         {
+          "equipment_range": "\u2265 20 A socket outlet"
+         },
+         {
+          "equipment_range": "Pendant socket outlet"
+         },
+         {
+          "equipment_range": "Socket outlet"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit_code": "UEEEL0012 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 96.875,
+   "elements_not_satisfied": [
+    {
+     "element": "PE3 - identifying underground services",
+     "role": "Plan",
+     "role_specifics": [
+      {
+       "role_specific": "Interpret drawings / documentation"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Underground systems"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Underground systems"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000145"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Install / Fabricate LV Wiring Systems and Supports"
+      }
+     ]
+    },
+    {
+     "element": "PE7 - installing of conduit, cable ladder/tray",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Metallic conduit"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Metallic conduit"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000145"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Install / Fabricate LV Wiring Systems and Supports"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit_code": "UEEEL0014 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 93.33333333333333,
+   "elements_not_satisfied": [
+    {
+     "element": "PE6 - conducting mandatory testing to ensure: compliance with AS/NZS 3000 mandatory test requirements and the application of mandatory tests following guidance of AS/NZS 3017 - insulation resistance of mains, sub-mains and final sub-circuits meets the regulatory requirements - earth continuity of the main earthing conductor, protective earthing conductors, combined protective earthing and neutral (PEN) conductors and bonding conductors meet the regulatory requirements - polarity of active, neutral and earth conductors including phase sequence and rotation meet the regulatory requirements - correct connections of active, neutral and protective earthing conductors are tested to ensure no short circuits between conductors, no transposition of conductors that could result in the earthing system or exposed conductive parts becoming energised, and no interconnection of conductors between different circuits, in accordance with regulatory requirements - verification that earth fault-loop impedance limitations are not exceeded in accordance with regulatory requirements - residual current devices (RCDs) have been correctly installed, their function verified, and the isolation of all switched poles verified, in accordance with regulatory requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Earth bond integrity"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": " ",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Earth bond integrity"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000153"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE6 - conducting mandatory testing to ensure: compliance with AS/NZS 3000 mandatory test requirements and the application of mandatory tests following guidance of AS/NZS 3017 - insulation resistance of mains, sub-mains and final sub-circuits meets the regulatory requirements - earth continuity of the main earthing conductor, protective earthing conductors, combined protective earthing and neutral (PEN) conductors and bonding conductors meet the regulatory requirements - polarity of active, neutral and earth conductors including phase sequence and rotation meet the regulatory requirements - correct connections of active, neutral and protective earthing conductors are tested to ensure no short circuits between conductors, no transposition of conductors that could result in the earthing system or exposed conductive parts becoming energised, and no interconnection of conductors between different circuits, in accordance with regulatory requirements - verification that earth fault-loop impedance limitations are not exceeded in accordance with regulatory requirements - residual current devices (RCDs) have been correctly installed, their function verified, and the isolation of all switched poles verified, in accordance with regulatory requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "RCD operation"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": " ",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "RCD operation"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE7 - selecting and using correct tools and equipment to isolate, test and troubleshoot electrical circuits testing and verifying alternate supplies, including: completing continuity and voltage testing, including output voltage of device/s - earth resistance testing, including: continuity of main earthing conductor -checking earth bonding integrity and equipotential bonded parts - insulation resistance test - polarity and checking operation of control device/s",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Alternate / dual supply OR Batteries OR Inverter OR Photovoltaic (PV) system OR Standby generator OR UPS OR SAPS) AND (Resistance / continuity)",
+      "minimum_equipment_range_occurrences": 2,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Alternate / dual supply"
+         },
+         {
+          "equipment_range": "Batteries"
+         },
+         {
+          "equipment_range": "Inverter"
+         },
+         {
+          "equipment_range": "Photovoltaic (PV) system"
+         },
+         {
+          "equipment_range": "Standby generator"
+         },
+         {
+          "equipment_range": "UPS"
+         },
+         {
+          "equipment_range": "SAPS"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Resistance / continuity"
+         }
+        ],
+        "operator": "AND"
+       },
+       {
+        "combination1": [
+         {
+          "equipment_range": "Alternate / dual supply"
+         },
+         {
+          "equipment_range": "Batteries"
+         },
+         {
+          "equipment_range": "Inverter"
+         },
+         {
+          "equipment_range": "Photovoltaic (PV) system"
+         },
+         {
+          "equipment_range": "Standby generator"
+         },
+         {
+          "equipment_range": "UPS"
+         },
+         {
+          "equipment_range": "SAPS"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Resistance / continuity"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000085"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Maintain / Repair LV Circuits and Equipment"
+      },
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit_code": "UEEEL0018 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 78.57142857142857,
+   "elements_not_satisfied": [
+    {
+     "element": "PE11 - determining current requirements for given final sub-circuits",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Maximum demand of final subcircuits"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Maximum demand of final subcircuits"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE17 - determining maximum demand for consumer mains and sub-mains final for an installation in accordance with industry and regulatory standards",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Maximum demand of final subcircuits"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Maximum demand of final subcircuits"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE22 - arranging installation loads onto separate circuits",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Divide installation into circuits"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Divide installation into circuits"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000147"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE28 - selecting circuit protection devices to satisfy requirements for discrimination, fault protection and overcurrent",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Select fuse"
+      },
+      {
+       "equipment_range": "Select circuit breaker"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Select fuse"
+       },
+       {
+        "equipment_range": "Select circuit breaker"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000071"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit_code": "UEEEL0023 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 100.0,
+   "elements_not_satisfied": []
+  },
+  {
+   "unit_code": "UEEEL0024 - Non simulated only",
+   "is_core_unit": true,
+   "percentage": 100.0,
+   "elements_not_satisfied": []
+  },
+  {
+   "unit_code": "UEEEL0039 - Non simulated version",
+   "is_core_unit": true,
+   "percentage": 90.0,
+   "elements_not_satisfied": [
+    {
+     "element": "E5 - Visually inspect and conduct safety testing on electrical installation",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Follow safe work procedures"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "RCD operation"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "RCD operation"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "R1.1 - a main switchboard supplying more than one circuit each for:lighting; socket outlets; fixed appliances",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Socket outlet"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Socket outlet"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "R1.1 - a main switchboard supplying more than one circuit each for:lighting; socket outlets; fixed appliances",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Heating"
+      },
+      {
+       "equipment_range": "Motor"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Heating"
+       },
+       {
+        "equipment_range": "Motor"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "R1.3 - one installation must include a safety service or alternate supply",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Alternate / dual supply"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Alternate / dual supply"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE4 - determining maximum demand and selecting cables for an installation, including mains, sub-mains and final sub-circuits",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Maximum demand of consumer mains"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Maximum demand of consumer mains"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000073"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE4 - determining maximum demand and selecting cables for an installation, including mains, sub-mains and final sub-circuits",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Maximum demand of submains"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Maximum demand of submains"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE4 - determining maximum demand and selecting cables for an installation, including mains, sub-mains and final sub-circuits",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Maximum demand of final subcircuits"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Maximum demand of final subcircuits"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Select / Arrange LV Wiring and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "PE8.4 - correct preparation for fitting and connection of electricity network operator equipment",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Metering / tails for meter connection"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Metering / tails for meter connection"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000145"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Install LV Appliances and Accessories"
+      }
+     ]
+    },
+    {
+     "element": "PE8.5 - ensuring correct polarity",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "(Consumer main) AND (Polarity)",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_range_combinations": [
+       {
+        "combination1": [
+         {
+          "equipment_range": "Consumer main"
+         }
+        ],
+        "combination2": [
+         {
+          "equipment_range": "Polarity"
+         }
+        ],
+        "operator": "AND"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000150"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "P12.2 - earth continuity of the main earthing conductor, protective earthing conductors, combined protective earthing and neutral (PEN) conductors, and bonding conductors in accordance with regulatory requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "Earth bond integrity"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "Earth bond integrity"
+       }
+      ]
+     },
+     "element_met_cards": [
+      {
+       "user_id": "anon-user-0000",
+       "card_id": "00000000-0000-4000-8000-000000000153"
+      }
+     ],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 1,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    },
+    {
+     "element": "P12.6 - residual current devices (RCDs) have been correctly installed, their function verified, and the isolation of all switched poles verified in accordance with regulatory requirements",
+     "role": "Carry Out",
+     "role_specifics": [
+      {
+       "role_specific": "Any"
+      }
+     ],
+     "equipment_ranges": [
+      {
+       "equipment_range": "RCD operation"
+      }
+     ],
+     "equipment_range_criteria": {
+      "minimum_demonstration_text": "AT LEAST ONE OF THE FOLLOWING",
+      "minimum_equipment_range_occurrences": 1,
+      "minimum_grouped_equipment_range_occurrences": 0,
+      "equipment_ranges": [
+       {
+        "equipment_range": "RCD operation"
+       }
+      ]
+     },
+     "element_met_cards": [],
+     "minimum_occurrences": 2,
+     "minimum_support": "CONSTANT",
+     "requirements_met": false,
+     "occurrences_met": 0,
+     "element_work_areas": [
+      {
+       "work_area": "Test / Verify LV Circuits and Equipment"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

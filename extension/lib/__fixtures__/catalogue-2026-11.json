@@ -1,0 +1,146 @@
+{
+ "_note": "GET /users/{id}/cards/work-areas of 20/11/2026, slimmed as content.js getCatalogue does. eProfiling's own lists, nothing personal.",
+ "workAreas": {
+  "Develop and Connect Control Circuits": {
+   "core": true
+  },
+  "Fault Find / Repair Network Substation Equipment": {
+   "core": false
+  },
+  "Fault Find / Repair Power Supplies": {
+   "core": false
+  },
+  "Fault Find / Repair Process Controls": {
+   "core": false
+  },
+  "Install / Align Lift Systems": {
+   "core": false
+  },
+  "Install / Commission Interval Metering": {
+   "core": false
+  },
+  "Install / Fabricate LV Wiring Systems and Supports": {
+   "core": true
+  },
+  "Install / Maintain Network Substation Equipment": {
+   "core": false
+  },
+  "Install / Maintain Rail Signalling Cables and Conductors": {
+   "core": false
+  },
+  "Install / Maintain Rail Signalling Equipment": {
+   "core": false
+  },
+  "Install / Modify Telecommunications Cabling": {
+   "core": false
+  },
+  "Install and Commission Split System Air-conditioning": {
+   "core": false
+  },
+  "Install Explosion-Protected Wiring Systems and Equipment": {
+   "core": false
+  },
+  "Install LV Appliances and Accessories": {
+   "core": true
+  },
+  "Install Refrigeration and Air-conditioning Pipe Work": {
+   "core": false
+  },
+  "Install Security Systems": {
+   "core": false
+  },
+  "Leave": {
+   "core": false
+  },
+  "Leave/Training": {
+   "core": false
+  },
+  "Maintain / Fault Find Circuits and Equipment in Hazardous Areas": {
+   "core": false
+  },
+  "Maintain / Repair LV Circuits and Equipment": {
+   "core": true
+  },
+  "Mount / Connect Switchgear and Controlgear": {
+   "core": false
+  },
+  "Overhaul / Repair Electrical Machines": {
+   "core": false
+  },
+  "Overhaul / Repair Explosion-Protected Electrical Equipment": {
+   "core": false
+  },
+  "Overhaul / Repair Switchgear and Controlgear": {
+   "core": false
+  },
+  "Perform Switching Operations": {
+   "core": false
+  },
+  "Provide Advice on Lighting Products": {
+   "core": false
+  },
+  "Select / Arrange LV Wiring and Equipment": {
+   "core": true
+  },
+  "Service / Repair Lift Systems": {
+   "core": false
+  },
+  "Set-up / Configure Programmable Controllers": {
+   "core": false
+  },
+  "Special Installations / Safety Services": {
+   "core": false
+  },
+  "Terminate LV Cables and Conductors": {
+   "core": true
+  },
+  "Test / Repair Rail Signalling Cables and Equipment": {
+   "core": false
+  },
+  "Test / Verify Hazardous Areas Electrical Installations": {
+   "core": false
+  },
+  "Test / Verify LV Circuits and Equipment": {
+   "core": true
+  },
+  "Test and Connect LV Machines": {
+   "core": true
+  },
+  "Training": {
+   "core": false
+  },
+  "Unemployed": {
+   "core": false
+  },
+  "Wind / Place Coils": {
+   "core": false
+  }
+ },
+ "activities": {
+  "Plan": [
+   "Hazard / risk assessment",
+   "Interpret drawings / documentation",
+   "Leave",
+   "Leave/Training",
+   "Obtain tools / materials",
+   "Select wiring / equipment",
+   "Training",
+   "Unemployed",
+   "Work clearance / permit procedures"
+  ],
+  "Carry out": [
+   "Deal with unplanned events",
+   "Dogging / rigging",
+   "Environmental / sustainable practices",
+   "Follow safe work procedures",
+   "Measure and mark out",
+   "Solder / de-solder"
+  ],
+  "Complete": [
+   "Clean up / store materials",
+   "Notify supervisor",
+   "Report / respond to workplace incident",
+   "Update drawings / documentation"
+  ]
+ }
+}

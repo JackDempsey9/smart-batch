@@ -1,0 +1,23 @@
+{
+ "_note": "SHA-256 of JSON.stringify of each scenario in single-record-scenarios.js at v1.5.1 (817821c, 20/11/2026), before any v1.6.0 change.",
+ "sha256": {
+  "july-38h": "7869eab6fb3660c36fa5cd1c3161659ad6f7c6a582fb6611583c7c13d7257b99",
+  "july-loaded-40h-calendar": "07f46b1b2fcc6972b0506ead36f83572cc1e43a21583461833282885ae682d94",
+  "sept-loaded-40h-calendar": "2c4e2de5d18a02bb96be2dc927539857c2b76b3a1d78650c39bd164289deab3b",
+  "sept-loaded-48h-minimal": "34967a84c97791a39caf464bf55f8a5dca280c7431d635d03148944a42d7114d",
+  "sept-loaded-1-line": "acaa717b6094c09d037e4d9278fe52b838da5cb31a202c0b18b908d2f29a9887",
+  "sept-monthly": "acd491567a3f9c53ba68e39837a6a04320eeeabeeaba3b94f5aca9d5d63bbbe0",
+  "nov-workplace-record-only-48h": "a371cc49635a5e1a127a3b59e07e7202e65804aafec70cc1e8102c7d0301df25",
+  "nov-workplace-record-only-future": "ede6ca4fbacac6792ea6a87f56c585084e5c7f3ae7f93b3e4d53ce613c5f5c55"
+ },
+ "bytes": {
+  "july-38h": 139313,
+  "july-loaded-40h-calendar": 244312,
+  "sept-loaded-40h-calendar": 220393,
+  "sept-loaded-48h-minimal": 140707,
+  "sept-loaded-1-line": 106075,
+  "sept-monthly": 105614,
+  "nov-workplace-record-only-48h": 41066,
+  "nov-workplace-record-only-future": 48819
+ }
+}

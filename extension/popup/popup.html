@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Batch - eProfiling Card Filler</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <!-- Top: brand + step progress (sticky) -->
+  <div class="top">
+    <header class="header">
+      <div class="mark" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 8l3.2 3.2L12.5 4" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="brand">
+        <h1>Smart Batch</h1>
+        <div class="brand-sub">eProfiling card filler <span class="ver mono" id="app-version"></span></div>
+      </div>
+      <button class="icon-btn" id="btn-info" title="How it works" aria-label="How it works">?</button>
+    </header>
+    <div class="steps" id="step-bar">
+      <div class="steps-segs" id="step-segs" aria-hidden="true"><i class="now"></i><i></i><i></i><i></i><i></i></div>
+      <div class="steps-text" id="step-text">Step 1 of 5 · Connect</div>
+    </div>
+  </div>
+
+  <!-- Screen 1: Connect -->
+  <main id="screen-connect" class="screen active">
+    <div class="loading" id="connect-loading">
+      <div class="spinner"></div>
+      <p>Reading your eProfiling profile...</p>
+    </div>
+
+    <div id="connect-not-found" style="display:none;">
+      <div class="empty">
+        <div class="empty-icon">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+            <circle cx="22" cy="22" r="19" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.4"/>
+            <line x1="12" y1="32" x2="32" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h2>Not logged in</h2>
+        <p>Open eProfiling and log in, then come back. Still stuck while logged in? eProfiling may have moved, so check for an extension update.</p>
+        <button class="btn btn-primary" id="btn-open-exemplar">Open eProfiling</button>
+        <a href="#" class="link-quiet log-link">Download log to send to Jack</a>
+      </div>
+    </div>
+
+    <div id="connect-found" style="display:none;">
+      <div class="card who">
+        <div class="who-avatar" id="user-avatar" aria-hidden="true">-</div>
+        <div class="who-text">
+          <div class="who-name" id="user-name">-</div>
+          <div class="who-meta" id="user-qual">-</div>
+          <div class="who-meta" id="user-employer">-</div>
+        </div>
+      </div>
+
+      <div id="progress-overview" style="display:none;">
+        <div class="tabs" id="connect-tabs" role="tablist" aria-label="Your progress">
+          <button class="tab active" role="tab" id="tab-btn-overview" data-tab="overview" aria-selected="true" aria-controls="tab-overview">Overview</button>
+          <button class="tab" role="tab" id="tab-btn-plan" data-tab="plan" aria-selected="false" aria-controls="tab-plan" tabindex="-1">Where this gets you<span class="tab-dot" id="plan-dot" style="display:none;" title="Something to check"></span></button>
+          <button class="tab" role="tab" id="tab-btn-left" data-tab="left" aria-selected="false" aria-controls="tab-left" tabindex="-1">Units left <span class="tab-n" id="core-left-count">-</span></button>
+        </div>
+
+        <div class="tabpanel active" id="tab-overview" role="tabpanel" aria-labelledby="tab-btn-overview">
+          <section class="card">
+            <div class="card-h">Your core progress</div>
+            <div id="core-progress"></div>
+          </section>
+          <p class="note" id="missing-note"></p>
+        </div>
+
+        <div class="tabpanel" id="tab-plan" role="tabpanel" aria-labelledby="tab-btn-plan" hidden>
+          <div id="connect-status"></div>
+        </div>
+
+        <div class="tabpanel" id="tab-left" role="tabpanel" aria-labelledby="tab-btn-left" hidden>
+          <section class="card flush">
+            <div id="incomplete-list" class="left-list"></div>
+          </section>
+        </div>
+      </div>
+
+      <div id="period-note" class="callout info" style="display:none;"></div>
+      <div id="duration-unsupported" class="callout info" style="display:none;">
+        <div id="duration-msg"></div>
+        <div id="duration-ask"></div>
+        <div><a href="#" class="link-quiet log-link">Download log to send to Jack</a></div>
+      </div>
+
+      <div id="qual-unsupported" style="display:none;">
+        <div class="callout error">Couldn't pull your progress from eProfiling. Make sure you're fully logged in and give it another crack.</div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="btn-configure" disabled>Set up the batch</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Screen 2: Configure -->
+  <main id="screen-configure" class="screen">
+    <section class="card">
+      <div class="card-h" id="weeks-h">Weeks</div>
+      <div class="detected" id="period-detected" style="display:none;"><span class="detected-tick" aria-hidden="true">&#10003;</span><div><b id="period-detected-title"></b><span id="period-detected-why"></span></div></div>
+      <div class="seg" role="radiogroup" aria-label="Which weeks">
+        <label class="seg-opt"><input type="radio" name="weeks-mode" id="cfg-weeks-auto" value="auto" checked><span id="weeks-auto-label">All missing weeks</span></label>
+        <label class="seg-opt"><input type="radio" name="weeks-mode" id="cfg-weeks-pick" value="pick"><span>Pick dates</span></label>
+      </div>
+      <p class="hint" id="weeks-auto-hint">Every week eProfiling has no card for, from your apprenticeship start to last Sunday.</p>
+      <div class="field-row" id="weeks-dates" style="display:none;">
+        <div class="field"><label for="cfg-start-date">From</label><input type="date" id="cfg-start-date"></div>
+        <div class="field"><label for="cfg-end-date">To</label><input type="date" id="cfg-end-date"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-h">Sign-off</div>
+      <div class="field">
+        <label for="cfg-supervisor">Who's signing off?</label>
+        <select id="cfg-supervisor"><option value="">Loading...</option></select>
+        <p class="hint" id="cfg-supervisor-hint" hidden>An admin account doesn't approve cards. It passes them on to one of your supervisors, so they may take longer to count.</p>
+      </div>
+      <div class="field">
+        <label for="cfg-support">Supervision</label>
+        <select id="cfg-support">
+          <option value="Minimal">Minimal</option>
+          <option value="Intermittent" selected>Intermittent</option>
+          <option value="Constant">Constant (close)</option>
+        </select>
+      </div>
+      <div class="field" id="cfg-note-wrap" style="display:none;">
+        <label for="cfg-note">Note on each work line <span class="req">required by your organisation</span></label>
+        <input type="text" id="cfg-note" maxlength="200" placeholder="e.g. Site work as listed">
+      </div>
+      <div class="callout warn" id="cfg-rules-warn" style="display:none;"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-h">Your normal week</div>
+      <div class="field-row">
+        <div class="field">
+          <label for="cfg-hours">Hours Mon&ndash;Fri</label>
+          <input type="number" id="cfg-hours" value="40" min="1" max="60" step="1">
+        </div>
+        <div class="field">
+          <label for="cfg-hours-mode">Weekends</label>
+          <select id="cfg-hours-mode">
+            <option value="auto">Same every week</option>
+            <option value="weekend">I'll type Sat / Sun</option>
+            <option value="manual">I'll type every day</option>
+          </select>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="cfg-sat">Saturday hours</label><input type="number" id="cfg-sat" value="0" min="0" max="24" step="0.5"></div>
+        <div class="field"><label for="cfg-sun">Sunday hours</label><input type="number" id="cfg-sun" value="0" min="0" max="24" step="0.5"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-h">Days off</div>
+      <div class="field">
+        <label for="cfg-state">State</label>
+        <select id="cfg-state">
+          <option value="">Pick your state</option>
+          <option value="sa">SA</option>
+          <option value="nsw">NSW</option>
+          <option value="vic">VIC</option>
+          <option value="qld">QLD</option>
+          <option value="wa">WA</option>
+          <option value="tas">TAS</option>
+          <option value="act">ACT</option>
+          <option value="nt">NT</option>
+        </select>
+      </div>
+      <div class="chips">
+        <label class="chip"><input type="checkbox" id="cfg-skip-ph" checked><span>Public holidays</span></label>
+        <label class="chip"><input type="checkbox" id="cfg-skip-rdo" checked><span>RDOs</span></label>
+        <label class="chip"><input type="checkbox" id="cfg-skip-shut" checked><span>Shutdowns</span></label>
+      </div>
+      <p class="hint">Booked on the card as Leave/Training, so the week still adds up.</p>
+    </section>
+
+    <details class="card opts" id="plan-options">
+      <summary>Plan options <span class="muted">optional</span></summary>
+      <div class="opts-body">
+        <div class="field">
+          <label for="cfg-lines">Work lines per card</label>
+          <select id="cfg-lines">
+            <option value="1">1 (simplest, may need more cards)</option>
+            <option value="2">2</option>
+            <option value="3" selected>3 (default)</option>
+          </select>
+          <p class="hint">A fortnight card gets one more line, a monthly card two more.</p>
+        </div>
+        <div class="field">
+          <label for="cfg-period">Card period</label>
+          <select id="cfg-period" style="display:none;">
+            <option value="auto">Automatic</option>
+            <option value="week">Weekly (Monday to Sunday)</option>
+            <option value="month">Calendar month (1st to last day)</option>
+          </select>
+          <p class="hint" id="cfg-period-hint"></p>
+        </div>
+        <div class="field">
+          <label>Finish these units first</label>
+          <div class="optlist" id="cfg-focus"><span class="muted">Loading...</span></div>
+          <div id="cfg-electives-box" hidden>
+            <div class="optsub">Electives on your full record</div>
+            <p class="hint optsub-hint">Only tick electives you really do. They are planned after your core units.</p>
+            <div class="optlist" id="cfg-electives"></div>
+            <button type="button" class="link link-btn" id="cfg-electives-all"></button>
+          </div>
+        </div>
+        <div class="field">
+          <label>Don't put hours in these work areas</label>
+          <div class="optlist" id="cfg-exclude"><span class="muted">Loading...</span></div>
+          <p class="hint">Tick any area you haven't actually worked in. Smart Batch uses another area a requirement allows where it can, and tells you if none is left.</p>
+        </div>
+      </div>
+    </details>
+
+    <div class="loading inline" id="weeks-loading" style="display:none;">
+      <div class="spinner"></div>
+      <p>Finding your missing weeks...</p>
+    </div>
+    <div id="cfg-error" class="callout error" style="display:none;"></div>
+
+    <div class="actions">
+      <button class="btn btn-secondary" id="btn-back-connect">Back</button>
+      <button class="btn btn-primary" id="btn-scan"><span class="btn-text">Scan my weeks</span></button>
+    </div>
+  </main>
+
+  <!-- Screen 3: Hours by day -->
+  <main id="screen-hours" class="screen">
+    <section class="card">
+      <div class="card-h">Hours by day</div>
+      <p class="hint" id="hours-note"></p>
+      <div class="hours-wrap"><table class="hours-grid" id="hours-grid"></table></div>
+    </section>
+    <div id="hours-error" class="callout error" style="display:none;"></div>
+    <div class="actions">
+      <button class="btn btn-secondary" id="btn-back-hours">Back</button>
+      <button class="btn btn-primary" id="btn-hours-continue"><span class="btn-text">Work out the cards</span></button>
+    </div>
+  </main>
+
+  <!-- Screen 4: Review -->
+  <main id="screen-review" class="screen">
+    <div class="eyebrow">Once your cards are approved</div>
+    <div id="rev-core-lift"></div>
+    <p class="note" id="rev-note"></p>
+
+    <div id="rev-period" class="callout info" style="display:none;"></div>
+    <div id="rev-check" class="callout ok" style="display:none;"></div>
+    <div id="rev-warn" class="callout warn" style="display:none;"></div>
+
+    <section class="card">
+      <div class="card-h">Your core units</div>
+      <div id="rev-journey"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-h">How this was worked out</div>
+      <ul class="how" id="rev-how"></ul>
+      <a href="#" class="link calc-link">See exactly how Smart Batch calculates this</a>
+    </section>
+
+    <div class="section-h"><span id="rev-plan-label">What each card does</span></div>
+    <div class="plan" id="rev-unit-list"></div>
+
+    <section class="card">
+      <div class="card-h">Still to go after this</div>
+      <div id="rev-cards-list"></div>
+    </section>
+
+    <div class="callout info" id="rev-honest">
+      <div><strong>Before you send, check every line is work you actually did.</strong></div>
+      <div>These cards go to your supervisor and onto your training record. Smart Batch picks work areas and hours that finish your units, but it doesn't know what you did each week. Lines marked "ordinary" assume your usual core work.</div>
+      <div>Where a requirement takes any one of several equipment ranges, the first one listed is ticked. Change it to the one you worked on. You can edit a card in eProfiling until it's approved.</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-secondary" id="btn-back-configure">Back</button>
+      <button class="btn btn-primary" id="btn-submit">Send it</button>
+    </div>
+  </main>
+
+  <!-- Screen 5: Result -->
+  <main id="screen-result" class="screen">
+    <div id="result-submitting">
+      <div class="loading">
+        <div class="spinner"></div>
+        <p id="submit-status-text">Sending your cards...</p>
+      </div>
+      <div class="meter"><div class="meter-fill" id="submit-progress-bar" style="width: 0%;"></div></div>
+      <div class="meter-text mono" id="submit-progress-text">0 / 0</div>
+    </div>
+
+    <div id="result-done" style="display:none;">
+      <div class="empty success">
+        <div class="empty-icon">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+            <path d="M15 24l7 7 11-14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h2 id="result-title">Sent.</h2>
+        <p id="result-summary">-</p>
+        <ul id="result-fails" class="fails"></ul>
+        <a href="#" class="link-quiet log-link" id="result-log-link" style="display:none;">Download log to send to Jack</a>
+      </div>
+      <div class="callout warn" id="result-stop" style="display:none;">
+        <div id="result-stop-text"></div>
+        <div><a href="#" class="link-quiet log-link">Download log to send to Jack</a></div>
+      </div>
+
+      <section class="card" id="result-proj-card">
+        <div class="card-h">Once your supervisor approves</div>
+        <div id="result-projections"></div>
+      </section>
+
+      <section class="card donate">
+        <div class="donate-h">Built by an electrician, not a company</div>
+        <p>Smart Batch was built during an apprenticeship by someone who got sick of filling in cards one at a time. Coffees cover the Chrome Web Store fees and the hours spent keeping up with eProfiling changes, so it keeps working for every apprentice who uses it.</p>
+        <p class="muted small">Same tool either way. No pressure.</p>
+        <a href="#" id="btn-donate-result" class="donate-btn">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 7h9v5.5a3.5 3.5 0 01-3.5 3.5h-2A3.5 3.5 0 013 12.5V7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 8.5h1a2.5 2.5 0 010 5h-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M5.5 3v2.5M7.5 2v3.5M9.5 3v2.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/></svg>
+          Buy me a coffee
+        </a>
+      </section>
+
+      <div class="actions">
+        <button class="btn btn-secondary" id="btn-done">Done</button>
+      </div>
+    </div>
+
+    <div id="result-error" style="display:none;">
+      <div class="callout error" id="result-error-msg"></div>
+      <a href="#" class="link-quiet log-link">Download log to send to Jack</a>
+      <div class="actions">
+        <button class="btn btn-secondary" id="btn-retry">Try again</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- How it's calculated (out of band, opened from Info or Review) -->
+  <main id="screen-calc" class="screen">
+    <div class="page-h">
+      <h2>How Smart Batch calculates</h2>
+      <p>Every number is either read from eProfiling or labelled with the rule behind it. This page lists every rule.</p>
+    </div>
+
+    <section class="card">
+      <div class="card-h">1. What it reads from eProfiling</div>
+      <p class="term"><strong>Your points</strong> in each work area, and the exact requirements each unit still needs (points marks, work areas, equipment, tasks).</p>
+      <p class="term"><strong>Your missing weeks.</strong> eProfiling's own list, skipping any week that already has an approved or pending card.</p>
+      <p class="term"><strong>Your cards</strong> (approved and pending), your active supervisors and admin accounts, eProfiling's current list of work areas and activities, and your organisation's card rules. All read live each time; nothing about your account is stored.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">2. What counts, and what's estimated</div>
+      <p class="term"><strong>Approved cards:</strong> counted. The "now" number is eProfiling's own figure, not ours.</p>
+      <p class="term"><strong>Cards waiting for approval:</strong> each line's hours at its own support level (section 4) are added to its work area, and its equipment and tasks are checked against the demonstration requirements. They're planned around, so no week is spent on what they already cover, and shown separately on Review. A line that joins areas with ";" earns nothing in eProfiling, so it isn't counted.</p>
+      <p class="term"><strong>This batch:</strong> worked out the same way, see section 4.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">3. How each week's card is chosen</div>
+      <p class="term">Smart Batch goes week by week, oldest first, and each card starts from what your approved cards, your waiting cards and the earlier cards in this batch already cover. Each week it lines up your open units: units you chose to finish first, then core units, then the ones closest to done.</p>
+      <p class="term"><strong>Line 1</strong> goes to the closest unit, with the hours it needs to finish. <strong>The rest of the week</strong> becomes lines 2 and 3 for the next units, so one card can move several units forward. A card has one to three work lines (you can choose fewer).</p>
+      <p class="term"><strong>Room to spare:</strong> a line that takes a work area past a points mark gets 1 % over the exact hours, plus <strong>one spare hour</strong> when your points are checked exact (section 4), so the mark still holds if an hour is trimmed off that line or one activity is removed before approval. The spare hour comes out of the same week, never added on top. If the week has no room for it, the line gets the exact hours plus 1 % and Review says so. Where the points are an estimate, the margin is 10 % instead.</p>
+      <p class="term"><strong>One line can count for several requirements</strong> when its area, support level, tasks and equipment match them, as eProfiling credits it. A unit that needs points in several areas gets hours in each of them.</p>
+      <p class="term"><strong>No hours lost:</strong> every card adds up to your week. Once every unit is covered, the remaining weeks get ordinary cards in the core areas you work most, marked "ordinary" on Review.</p>
+      <p class="term"><strong>One area per line:</strong> eProfiling credits each line on its own, and a line joining areas with ";" earns nothing, so Smart Batch never does that.</p>
+      <p class="term"><strong>Support level:</strong> your choice is a floor, raised on a card only when a requirement demands more independence.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">4. Points</div>
+      <p class="term"><strong>UEE30820 and UEE33020:</strong> eProfiling publishes the formula for these qualifications, and Smart Batch uses it as published. A line earns <strong>hours x 1.564 x its support level (CONSTANT 0.6, INTERMITTENT 0.8, MINIMAL 1.0) x the average value of its listed activities</strong>, once the card is approved. Hazard / risk assessment, Select wiring / equipment, Deal with unplanned events and Report / respond to workplace incident are worth 1.2; Dogging / rigging and Update drawings / documentation 1.1; other activities 1.0; Leave, Leave/Training, Training and Unemployed 0, though they still count in the average. A line with the standard activities earns <strong>1.00 points an hour at CONSTANT, 1.33 at INTERMITTENT and 1.67 at MINIMAL</strong>. Each time it loads, Smart Batch checks the formula against your own approved points and only calls the numbers exact when they match. Previous Work Recognition accounts (1.238 instead of 1.564) are found the same way; any other mismatch is scaled down to your cards and shown as an estimate, as is an account with too little approved work to check. The values are only for working out points: list the activities you actually did. Equipment ranges, the number of lines and the date make no difference.</p>
+      <p class="term"><strong>Other qualifications:</strong> the formula hasn't been checked for them, so Smart Batch uses rates measured on real cards: <strong>INTERMITTENT 1.34 points an hour and MINIMAL 1.67</strong>, times the share of listed activities that are real work. <strong>CONSTANT</strong> is measured from your own approved cards when you have some CONSTANT hours approved in a real work area, and the screen says so. Until then it's about 1.00 an hour, a guess, labelled as one. eProfiling's own total after approval is always the final word.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">5. Checks before anything is sent</div>
+      <p class="term"><strong>Every week</strong> is checked with eProfiling's own date check, the one its card form uses. A week that already has a card (often a hidden draft) is left out of the batch and listed.</p>
+      <p class="term"><strong>The checks adapt to you.</strong> Smart Batch works out whether you submit weekly, fortnightly or monthly cards, from your organisation's setting and your own recent cards. Before anything is sent it checks every card against that rule, and if one breaks it, it rebuilds the cards the right way and tells you. The first card is sent on its own: if eProfiling refuses it, nothing else goes.</p>
+      <p class="term"><strong>Every line</strong> is checked against eProfiling's current work areas and activities, and against your organisation's rules (for example a required note). Anything eProfiling would refuse stops the send, with the reason.</p>
+      <p class="term"><strong>Long cards:</strong> eProfiling flags cards over 70 hours, so Smart Batch warns you first.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">6. Hours and days off</div>
+      <p class="term">Hours come from your normal week (Configure and Hours steps). Public holidays, RDOs and shutdowns from your state's calendar are taken off and booked as Leave/Training, so the week still adds up. A week with nothing worked becomes a leave-only card.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">7. Why "units to go" can stay high</div>
+      <p class="term"><strong>Not enough weeks.</strong> Smart Batch can only fill weeks eProfiling lists as missing. It can't make cards for future weeks.</p>
+      <p class="term"><strong>Real work still to do.</strong> Some units need more hours in an area than your remaining weeks can supply.</p>
+      <p class="term"><strong>Forecast:</strong> after the plan, the same planner runs on ordinary future weeks until every core unit is done, and tells you roughly how many more weekly cards and when.</p>
+      <p class="term"><strong>Draft cards</strong> count toward nothing, and a draft on a week can stop a new card for it. Submit or delete drafts in eProfiling.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">What it never does</div>
+      <p class="term">It never approves anything (only your supervisor can), never edits your existing cards, and sends nothing until you press Send.</p>
+    </section>
+
+    <div class="actions">
+      <button class="btn btn-secondary" id="btn-calc-back">Back</button>
+    </div>
+  </main>
+
+  <!-- Info (out of band) -->
+  <main id="screen-info" class="screen">
+    <div class="page-h">
+      <h2>What is Smart Batch?</h2>
+      <p>It reads your real progress from eProfiling and fills your missing weekly cards with the work areas that actually move your units forward, using eProfiling's own record of what each unit still needs.</p>
+    </div>
+
+    <section class="card">
+      <div class="card-h">How it works</div>
+      <ol class="steps-list">
+        <li><strong>Reads your real gaps.</strong> Your points per work area and the exact requirements each unit still needs.</li>
+        <li><strong>Finds your missing weeks.</strong> eProfiling's own list, skipping weeks already covered by an approved or pending card.</li>
+        <li><strong>Builds one card per week.</strong> One to three work lines aimed at the units closest to finishing, plus Leave/Training for days off.</li>
+        <li><strong>Checks, then sends.</strong> Every week and line is checked with eProfiling first, against your own weekly, fortnightly or monthly rule, and fixed if it doesn't fit. Cards count once your supervisor approves them.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <div class="card-h">Reading your eProfiling report</div>
+      <p class="term"><strong>Units</strong> are what your RTO signs off. Each has two halves: <em>experience</em> (points in its work areas reaching a benchmark, or a set number of areas met) and <em>demonstration</em> (specific equipment and tasks seen on approved cards). The report's bar for a unit is the average of the two halves, rounded down; a unit is complete only when both are 100%.</p>
+      <p class="term"><strong>Work areas</strong> are where your hours and points land. The report's "Core units complete" table lists core <em>work areas</em> (usually 8), not units. One area can feed several units.</p>
+      <p class="term"><strong>Two qualification records:</strong> many profiles carry a "Non Simulated" record (the workplace record: only the on-the-job part of each unit) and the full qualification (every element of each unit). eProfiling counts each one on its own, so one can be complete while the other is still short. Smart Batch reads both and plans the core units of each. It never plans the full record's electives, because that record lists every elective, not the ones you chose.</p>
+      <p class="term"><strong>The big percentage</strong> on the first screen is the average of your core-unit bars, the figure an RTO quotes. With two records it covers the core units of both, each at its lower bar, and each record's own standing is listed under it.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">Approved vs waiting</div>
+      <p class="term">eProfiling only counts <strong>approved</strong> cards, so "now" is exactly what eProfiling shows today. Cards waiting for your supervisor are worked out at each line's own support level and planned around, never shown as eProfiling's own number. <a href="#" class="link calc-link">How it's calculated</a></p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">Holidays, RDOs and shutdowns</div>
+      <p class="term">Days off come from DataQuoll (<a href="#" class="link" id="btn-dataquoll-link">dataquoll.io</a>): public holidays from the Fair Work Ombudsman list, RDOs and shutdowns from the CEPU and ETU industry calendars. The calendar is built into Smart Batch, so nothing is sent anywhere. Treat it as a guide; your EBA and employer decide what applies.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-h">Help work out eProfiling's points</div>
+      <p class="term">Download a small file of your hours and points by work area, support level and activity list. It has <strong>no names, dates or card ids</strong>, and nothing is sent anywhere: you choose whether to email it. Most useful from qualifications other than UEE30820 and UEE33020, whose formula eProfiling publishes, especially with approved CONSTANT hours.</p>
+      <a href="#" class="link points-link">Download points data (optional)</a>
+    </section>
+
+    <section class="card donate">
+      <div class="donate-h">Support the developer</div>
+      <p>Built by an electrician during an apprenticeship, not by a company. Coffees cover store fees and keeping up with eProfiling changes. Same tool either way.</p>
+      <a href="#" id="btn-donate" class="donate-btn">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 7h9v5.5a3.5 3.5 0 01-3.5 3.5h-2A3.5 3.5 0 013 12.5V7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 8.5h1a2.5 2.5 0 010 5h-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M5.5 3v2.5M7.5 2v3.5M9.5 3v2.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/></svg>
+        Buy me a coffee
+      </a>
+    </section>
+
+    <div class="foot">
+      <span>Part of <a href="#" id="btn-brand-link" class="link">SEY Solutions</a>, digital tools for the trades.</span>
+      <a href="#" class="link-quiet log-link">Download log to send to Jack</a>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-secondary" id="btn-info-back">Back</button>
+    </div>
+  </main>
+
+  <!-- Confirmation Modal -->
+  <div class="confirm-overlay" id="confirm-overlay" style="display:none;">
+    <div class="confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="confirm-h">
+      <div class="confirm-icon">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.5" opacity="0.3"/><path d="M20 27V13M20 13l-5 5M20 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h2 id="confirm-h">Send this batch?</h2>
+      <p id="confirm-text">You're about to send cards to eProfiling for sign-off.</p>
+      <div class="confirm-actions">
+        <button class="btn btn-secondary" id="btn-confirm-cancel">Cancel</button>
+        <button class="btn btn-primary" id="btn-confirm-submit">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../lib/calendar-data.js"></script>
+  <script src="../lib/algorithm.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

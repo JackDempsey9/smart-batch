@@ -1,0 +1,508 @@
+[
+ {
+  "status": "APPROVED",
+  "start_time": "2024-12-02T00:00:00",
+  "end_time": "2024-12-08T23:59:59.999999999",
+  "version": 1,
+  "card_id": "00000000-0000-4000-8000-000000000073",
+  "nominated_supervisor": "00000000-0000-4000-8000-000000000001",
+  "work_areas": [
+   {
+    "work_area": "Select / Arrange LV Wiring and Equipment",
+    "minutes_worked": 2400,
+    "equipment_ranges": [
+     {
+      "equipment_range": "Domestic / residential"
+     },
+     {
+      "equipment_range": "Safety services"
+     },
+     {
+      "equipment_range": "Three phase loads"
+     },
+     {
+      "equipment_range": "Maximum demand of consumer mains"
+     },
+     {
+      "equipment_range": "Arrange control and protection"
+     },
+     {
+      "equipment_range": "Coordinate circuit wiring and protection"
+     },
+     {
+      "equipment_range": "Select control / isolation device"
+     },
+     {
+      "equipment_range": "Select cables for consumer mains"
+     },
+     {
+      "equipment_range": "Select cable supports / enclosures"
+     },
+     {
+      "equipment_range": "Select cables for final subcircuits"
+     },
+     {
+      "equipment_range": "Select cables for submains"
+     },
+     {
+      "equipment_range": "Select earthing conductors"
+     }
+    ],
+    "activities": [
+     {
+      "activity": "Hazard / risk assessment"
+     },
+     {
+      "activity": "Interpret drawings / documentation"
+     },
+     {
+      "activity": "Obtain tools / materials"
+     },
+     {
+      "activity": "Select wiring / equipment"
+     },
+     {
+      "activity": "Work clearance / permit procedures"
+     },
+     {
+      "activity": "Deal with unplanned events"
+     },
+     {
+      "activity": "Follow safe work procedures"
+     },
+     {
+      "activity": "Environmental / sustainable practices"
+     },
+     {
+      "activity": "Measure and mark out"
+     },
+     {
+      "activity": "Clean up / store materials"
+     },
+     {
+      "activity": "Notify supervisor"
+     },
+     {
+      "activity": "Report / respond to workplace incident"
+     },
+     {
+      "activity": "Update drawings / documentation"
+     }
+    ],
+    "supervision_level": "INTERMITTENT",
+    "evidences": []
+   }
+  ]
+ },
+ {
+  "status": "APPROVED",
+  "start_time": "2026-02-16T00:00:00",
+  "end_time": "2026-02-22T23:59:59.999999999",
+  "version": 2,
+  "card_id": "00000000-0000-4000-8000-000000000026",
+  "nominated_supervisor": "00000000-0000-4000-8000-000000000001",
+  "work_areas": [
+   {
+    "work_area": "Maintain / Repair LV Circuits and Equipment; Install LV Appliances and Accessories; Terminate LV Cables and Conductors",
+    "minutes_worked": 2800,
+    "equipment_ranges": [
+     {
+      "equipment_range": "Open circuit"
+     },
+     {
+      "equipment_range": "Short circuit"
+     },
+     {
+      "equipment_range": "Insulation failure"
+     },
+     {
+      "equipment_range": "Incorrect connections"
+     },
+     {
+      "equipment_range": "Component failure"
+     },
+     {
+      "equipment_range": "Mechanical failure"
+     },
+     {
+      "equipment_range": "Unsafe condition"
+     },
+     {
+      "equipment_range": "Dismantle / assemble"
+     },
+     {
+      "equipment_range": "Adhesive"
+     },
+     {
+      "equipment_range": "Brick wall"
+     },
+     {
+      "equipment_range": "Concrete wall"
+     },
+     {
+      "equipment_range": "Hollow wall"
+     },
+     {
+      "equipment_range": "Metal fixing"
+     },
+     {
+      "equipment_range": "Lighting - commercial"
+     },
+     {
+      "equipment_range": "Lighting - industrial"
+     },
+     {
+      "equipment_range": "10 A socket outlet"
+     },
+     {
+      "equipment_range": "15 A socket outlet"
+     },
+     {
+      "equipment_range": "Mixed circuit"
+     },
+     {
+      "equipment_range": "Main switchboard"
+     },
+     {
+      "equipment_range": "Main switch"
+     },
+     {
+      "equipment_range": "Protection device"
+     },
+     {
+      "equipment_range": "Distribution switchboard"
+     },
+     {
+      "equipment_range": "Earthing system / components"
+     },
+     {
+      "equipment_range": "Crimper"
+     },
+     {
+      "equipment_range": "Conduit / trunking"
+     },
+     {
+      "equipment_range": "Copper conductor"
+     },
+     {
+      "equipment_range": "Stud terminal"
+     },
+     {
+      "equipment_range": "Tunnel terminal"
+     },
+     {
+      "equipment_range": "Screw terminal"
+     },
+     {
+      "equipment_range": "Spring terminal"
+     },
+     {
+      "equipment_range": "Plug-in terminal"
+     }
+    ],
+    "activities": [
+     {
+      "activity": "Hazard / risk assessment"
+     },
+     {
+      "activity": "Interpret drawings / documentation"
+     },
+     {
+      "activity": "Obtain tools / materials"
+     },
+     {
+      "activity": "Select wiring / equipment"
+     },
+     {
+      "activity": "Work clearance / permit procedures"
+     },
+     {
+      "activity": "Environmental / sustainable practices"
+     },
+     {
+      "activity": "Deal with unplanned events"
+     },
+     {
+      "activity": "Follow safe work procedures"
+     },
+     {
+      "activity": "Measure and mark out"
+     },
+     {
+      "activity": "Clean up / store materials"
+     },
+     {
+      "activity": "Notify supervisor"
+     },
+     {
+      "activity": "Report / respond to workplace incident"
+     }
+    ],
+    "supervision_level": "CONSTANT",
+    "evidences": []
+   }
+  ]
+ },
+ {
+  "status": "APPROVED",
+  "start_time": "2024-09-09T00:00:00",
+  "end_time": "2024-09-15T23:59:59.999999999",
+  "version": 2,
+  "card_id": "00000000-0000-4000-8000-000000000085",
+  "nominated_supervisor": "00000000-0000-4000-8000-000000000001",
+  "work_areas": [
+   {
+    "work_area": "Maintain / Repair LV Circuits and Equipment",
+    "minutes_worked": 1200,
+    "equipment_ranges": [
+     {
+      "equipment_range": "Photovoltaic (PV) system"
+     },
+     {
+      "equipment_range": "Component failure"
+     },
+     {
+      "equipment_range": "Incorrect connections"
+     },
+     {
+      "equipment_range": "Insulation failure"
+     },
+     {
+      "equipment_range": "Unsafe condition"
+     },
+     {
+      "equipment_range": "Dismantle / assemble"
+     },
+     {
+      "equipment_range": "Clean / replace components"
+     },
+     {
+      "equipment_range": "Repair components"
+     },
+     {
+      "equipment_range": "Safe isolation / lock out tag out"
+     },
+     {
+      "equipment_range": "Distribution switchboard"
+     },
+     {
+      "equipment_range": "Insulation resistance"
+     },
+     {
+      "equipment_range": "Polarity"
+     },
+     {
+      "equipment_range": "Resistance / continuity"
+     },
+     {
+      "equipment_range": "Visual inspection"
+     },
+     {
+      "equipment_range": "Voltage"
+     },
+     {
+      "equipment_range": "Other test"
+     }
+    ],
+    "activities": [
+     {
+      "activity": "Hazard / risk assessment"
+     },
+     {
+      "activity": "Interpret drawings / documentation"
+     },
+     {
+      "activity": "Obtain tools / materials"
+     },
+     {
+      "activity": "Select wiring / equipment"
+     },
+     {
+      "activity": "Work clearance / permit procedures"
+     },
+     {
+      "activity": "Deal with unplanned events"
+     },
+     {
+      "activity": "Environmental / sustainable practices"
+     },
+     {
+      "activity": "Follow safe work procedures"
+     },
+     {
+      "activity": "Measure and mark out"
+     },
+     {
+      "activity": "Clean up / store materials"
+     },
+     {
+      "activity": "Notify supervisor"
+     },
+     {
+      "activity": "Report / respond to workplace incident"
+     },
+     {
+      "activity": "Update drawings / documentation"
+     }
+    ],
+    "supervision_level": "MINIMAL",
+    "evidences": []
+   },
+   {
+    "work_area": "Test / Verify LV Circuits and Equipment",
+    "minutes_worked": 1200,
+    "equipment_ranges": [
+     {
+      "equipment_range": "d.c. equipment"
+     },
+     {
+      "equipment_range": "Submain"
+     },
+     {
+      "equipment_range": "Component failure"
+     },
+     {
+      "equipment_range": "Incorrect connections"
+     },
+     {
+      "equipment_range": "Unsafe condition"
+     },
+     {
+      "equipment_range": "Take steps to prevent fault reoccurring"
+     },
+     {
+      "equipment_range": "Final testing and re-commissioning"
+     },
+     {
+      "equipment_range": "Replace components"
+     },
+     {
+      "equipment_range": "Dismantle / assemble"
+     },
+     {
+      "equipment_range": "Correct connections"
+     },
+     {
+      "equipment_range": "Insulation resistance"
+     },
+     {
+      "equipment_range": "Polarity"
+     },
+     {
+      "equipment_range": "Resistance / continuity"
+     },
+     {
+      "equipment_range": "Safe isolation / lock out tag out"
+     },
+     {
+      "equipment_range": "Visual inspection"
+     },
+     {
+      "equipment_range": "Voltage"
+     }
+    ],
+    "activities": [
+     {
+      "activity": "Hazard / risk assessment"
+     },
+     {
+      "activity": "Leave/Training"
+     },
+     {
+      "activity": "Interpret drawings / documentation"
+     },
+     {
+      "activity": "Obtain tools / materials"
+     },
+     {
+      "activity": "Select wiring / equipment"
+     },
+     {
+      "activity": "Work clearance / permit procedures"
+     },
+     {
+      "activity": "Follow safe work procedures"
+     },
+     {
+      "activity": "Environmental / sustainable practices"
+     },
+     {
+      "activity": "Deal with unplanned events"
+     },
+     {
+      "activity": "Measure and mark out"
+     },
+     {
+      "activity": "Notify supervisor"
+     },
+     {
+      "activity": "Clean up / store materials"
+     },
+     {
+      "activity": "Update drawings / documentation"
+     },
+     {
+      "activity": "Report / respond to workplace incident"
+     }
+    ],
+    "supervision_level": "MINIMAL",
+    "evidences": []
+   }
+  ]
+ },
+ {
+  "status": "APPROVED",
+  "start_time": "2026-04-06T00:00:00",
+  "end_time": "2026-04-12T23:59:59.999999999",
+  "version": 2,
+  "card_id": "00000000-0000-4000-8000-000000000019",
+  "nominated_supervisor": "00000000-0000-4000-8000-000000000001",
+  "work_areas": [
+   {
+    "work_area": "",
+    "minutes_worked": 2400,
+    "equipment_ranges": [],
+    "activities": [
+     {
+      "activity": "Hazard / risk assessment"
+     },
+     {
+      "activity": "Interpret drawings / documentation"
+     },
+     {
+      "activity": "Obtain tools / materials"
+     },
+     {
+      "activity": "Select wiring / equipment"
+     },
+     {
+      "activity": "Work clearance / permit procedures"
+     },
+     {
+      "activity": "Environmental / sustainable practices"
+     },
+     {
+      "activity": "Deal with unplanned events"
+     },
+     {
+      "activity": "Follow safe work procedures"
+     },
+     {
+      "activity": "Measure and mark out"
+     },
+     {
+      "activity": "Clean up / store materials"
+     },
+     {
+      "activity": "Notify supervisor"
+     },
+     {
+      "activity": "Report / respond to workplace incident"
+     }
+    ],
+    "supervision_level": "CONSTANT",
+    "evidences": []
+   }
+  ]
+ }
+]
