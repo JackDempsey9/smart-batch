@@ -28,7 +28,7 @@ Every card still goes to your supervisor, who decides. Only fill in cards for wo
 
 ## Privacy
 
-Smart Batch runs in your browser. It talks only to eProfiling, using the login you already have open. It has no server, no accounts, no analytics and no tracking. The full policy is at [seysolutions.com.au/apps-privacy](https://seysolutions.com.au/apps-privacy/).
+Smart Batch runs in your browser. The version in this repo talks only to eProfiling, using the login you already have open. Versions before 1.7.0 also ask dataquoll.io, a calendar service run by the maintainer, for your state's holiday calendar, and send only your state and a date range. There are no accounts, no analytics and no tracking. Read the [full privacy policy](https://seysolutions.com.au/projects/exemplar-bulk-uploader/privacy-policy/).
 
 ## Development
 
